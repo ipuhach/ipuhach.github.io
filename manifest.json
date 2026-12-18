@@ -1,6 +1,6 @@
 {
   "name": "Video Trimmer",
-  "short_name": "VidTrim",
+  "short_name": "Video Trimmer",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
